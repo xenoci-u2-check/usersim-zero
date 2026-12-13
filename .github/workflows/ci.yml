@@ -1,0 +1,7 @@
+name: ci
+on: [push, workflow_dispatch]
+jobs:
+  ios:
+    runs-on: xenobox
+    steps:
+      - run: sw_vers
